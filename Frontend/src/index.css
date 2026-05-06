@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-charcoal: #0d0d0d;
+  --color-card: #1a1a1a;
+  --color-border: #2a2a2a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-charcoal text-white font-sans antialiased selection:bg-teal-500/30;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-charcoal;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full hover:bg-gray-700 transition-colors;
+}
+
+.glass-panel {
+  @apply bg-card border border-border rounded-xl;
+}
+
+.softboard-container {
+  @apply relative min-h-[600px] w-full overflow-hidden rounded-2xl bg-[#121212] border border-border;
+  background-image: radial-gradient(#2a2a2a 1px, transparent 1px);
+  background-size: 30px 30px;
+}

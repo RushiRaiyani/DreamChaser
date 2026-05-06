@@ -1,0 +1,64 @@
+############################
+# Dependencies (frontend + backend)
+############################
+node_modules
+
+############################
+# Logs
+############################
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+############################
+# Environment variables (VERY IMPORTANT)
+############################
+.env
+.env.local
+.env.*.local
+
+############################
+# Build outputs
+############################
+dist
+dist-ssr
+build
+coverage
+
+############################
+# OS / Editor files
+############################
+.DS_Store
+.vscode
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+############################
+# Runtime / system files (backend)
+############################
+pids
+*.pid
+*.seed
+*.pid.lock
+
+############################
+# Temp files
+############################
+tmp
+temp
+
+############################
+# Optional MongoDB / local DB dumps (if any)
+############################
+*.bak
+*.dump
+*.gz
